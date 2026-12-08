@@ -1,9 +1,0 @@
-description: "Stress for Swift: internal force per area, in pascals, as a kind of quantity, distinct from pressure."
-topics:
-  - primitives
-  - quantity
-  - physics
-homepage: "https://rule.codes"
-readme:
-  family: E
-class: atom
